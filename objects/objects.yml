@@ -1,0 +1,24 @@
+# Optional settings for the Snowflake objects DAG in this schema folder (ticket 13099).
+# OBJECTS: folders to run, in this order. Replaces the default order
+#          (file_formats, stages, tables, views, sequences, streams, functions, procedures, tasks, dml).
+#          Nested folders are allowed; tables/release_v11 shows up as task group tables_release_v11.
+OBJECTS:
+  - "tables"
+  - "tables/release_v11"
+  - "functions"
+  - "procedures"
+  - "streams"
+
+# TASKS: optional. Per folder, the only SQL files that become tasks.
+#        A folder not listed here keeps all its SQL files. [] means no tasks (folder hidden).
+TASKS:
+  tables:
+    - "00_drop_tables.sql"
+    - "01_create_costs.sql"
+    - "02_create_forestfires.sql"
+    - "03_create_forestfire_costs.sql"
+    - "04_load_costs.sql"
+    - "05_load_forestfires.sql"
+    - "06_load_forestfire_costs.sql"
+    # 07_transform_forestfire_costs.sql left out on purpose: no task for it
+  procedures: []
