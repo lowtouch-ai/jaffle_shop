@@ -19,6 +19,6 @@ TASKS:
     - "03_create_forestfire_costs.sql"
     - "04_load_costs.sql"
     - "05_load_forestfires.sql"
-    - "06_load_forestfire_costs.sql"
+    #- "06_load_forestfire_costs.sql"
     # 07_transform_forestfire_costs.sql left out on purpose: no task for it
   procedures: []
