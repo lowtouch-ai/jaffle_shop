@@ -5,9 +5,9 @@
 OBJECTS:
   - "tables"
   - "tables/release_v11"
+  - "streams"
   - "functions"
   - "procedures"
-  - "streams"
 
 # TASKS: optional. Per folder, the only SQL files that become tasks.
 #        A folder not listed here keeps all its SQL files. [] means no tasks (folder hidden).
